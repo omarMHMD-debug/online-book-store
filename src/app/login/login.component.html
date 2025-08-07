@@ -1,0 +1,12 @@
+<div class="conatiner">
+    <h1>Omar login</h1>
+    <form (ngSubmit)="onSubmit()"[formGroup]="login">
+
+        <input type="text" placeholder="Username" formControlName="username">
+        <input type="password" placeholder="password" formControlName="password">
+
+        <input type="submit" value="Login" class="btn btn-primary" [disabled]="login.invalid">
+    </form>
+</div>
+
+

@@ -1,0 +1,15 @@
+.divClass{
+    background-color: green;
+    overflow: auto;
+    position: relative;
+    height: 200px;
+}
+
+.divClass ul{
+    background-color: red;
+}
+select{
+    background-color: aqua;
+    overflow: hidden !important;
+    position:absolute;
+}

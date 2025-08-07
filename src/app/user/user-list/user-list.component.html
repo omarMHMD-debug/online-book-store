@@ -1,0 +1,76 @@
+<pre>{{ users | json }}</pre>
+
+<div class="container">
+  <div class="row">
+    <button
+      (click)="addNewUser()"
+      class="col-3 btn btn-primary"
+      *appHidElement="data.getUserRole"
+    >
+      Add User/Users
+    </button>
+    <table class="tabl">
+      <thead>
+        <tr>
+          <th>{{ "Image" | uppercase }}</th>
+          <th>{{ "first name" | uppercase }}</th>
+          <th>{{ "last name" | uppercase }}</th>
+          <th>{{ "username" | uppercase }}</th>
+          <th>{{ "role" | uppercase }}</th>
+
+          <th>{{ "contact" | uppercase }}</th>
+          <th>{{ "Date of Birth" | uppercase }}</th>
+          <th>{{ "delete" | uppercase }}</th>
+          <th>{{ "update" | uppercase }}</th>
+          <th>{{ "activate\deactive" | uppercase }}</th>
+        </tr>
+        <tr *ngFor="let user of users">
+          <td>
+            <img
+              [src]="
+                user.imageName ? sanitizeUrl(user.imageName) : data.userAvatar
+              "
+            />
+          </td>
+          <td>{{ user.fName | capitalize }}</td>
+          <td>{{ user.lName | capitalize }}</td>
+          <td>{{ user.username | capitalize }}</td>
+          <td>{{ user.role | capitalize : "upper" }}</td>
+          <td>{{ user.mPhone }}</td>
+          <td>{{ user.DOB | date : "d MMMM y" : "UTC" | uppercase }}</td>
+          <td>
+            <button class="btn btn-danger" (click)="deleteUser(user.uuid)">
+              Delete
+            </button>
+          </td>
+          <td>
+            <button class="btn btn-success" (click)="updateUser(user.uuid)">
+              Update
+            </button>
+          </td>
+          <td>
+            <button
+              class="btn btn-danger"
+              [appActiveDeactive]="user.status"
+              (click)="confirmation(user.uuid)"
+            ></button>
+          </td>
+        </tr>
+      </thead>
+    </table>
+
+    <ng-template #templateContent>
+      <div id="modal">
+        <select (change)="selectMe($event.target.value)">
+          <option value="" hidden>Select an Element</option>
+          <option value="addNewUser">Add New User</option>
+          <option value="BulkUploadUser">Bulk Upload User</option>
+          <option value="downloadUserList">Download List of Users</option>
+        </select>
+      </div>
+      <div *ngIf="selectedValue == 'BulkUploadUser'">
+        <input type="file" (change)="uploaded($event)" accept=".csv" />
+      </div>
+    </ng-template>
+  </div>
+</div>

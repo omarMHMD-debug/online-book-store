@@ -1,0 +1,31 @@
+header {
+  height: 100px;
+  background-color: #ddd;
+}
+header .my-logo{
+    float: left;
+}
+header .my-logo img {
+  height: 100px;
+  width: 100px;
+}
+.menu{
+    background-color: green;
+    float: left;
+    height: 100px;
+}
+.menu ul{
+    list-style-type: none;
+}
+.menu ul li{
+    float: left;
+    margin-right: 10px;
+    background-color: #ccc;
+    padding: 10px;
+    margin-top: 50px;
+    height: 40px;
+}
+.menu ul li a{
+    text-decoration: none;
+    font-size: 16px;
+}

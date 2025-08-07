@@ -1,0 +1,65 @@
+<div class="container">
+    <img [src]="previewURL? previewURL: sanitizeUrl()"/>
+    <form (ngSubmit)="onSubmit()" [formGroup]="myForm" > 
+
+        <ng-container [ngTemplateOutlet]="(mode=='add'||imageName=='')? showFileInput:'' "></ng-container>
+        <ng-container [ngTemplateOutlet]="nameAndXbutton?imageAndButton:''"></ng-container>
+        <ng-container [ngTemplateOutlet]="displayFileInput?showFileInput:''"></ng-container>
+        <ng-container [ngTemplateOutlet]="bookName? displayBookName:''"></ng-container>
+        <ng-template #imageAndButton>{{imageName}} <button type="button" class="close-button" (click)="deleteUploadedImage()" ><mat-icon class="custom-close-icon ">close</mat-icon></button><br/><br/></ng-template>
+        <ng-template #displayBookName>{{bookName}} <button type="button" class="close-button" (click)="deleteUploadedBook()" > <mat-icon class="custom-close-icon">close</mat-icon></button></ng-template>
+        <ng-template #showFileInput>
+            <input type="file"  id="image" name="imageName" (change)="onImagePicked($event)" /><br/>
+        </ng-template>
+         <br/>
+         <ng-container *ngIf="!bookName">
+            <input type="file" name="bookName" id="uploadedBook" (change)="onFilePicked($event)">
+         </ng-container>
+         <br/>
+         <br/>
+
+         <input type="number" name="nuymOfCopies" formControlName="numOfCopies" placeholder="Number of Copies"/>
+         <br/>
+         <p class="error-control" *ngIf="validations('numOfCopies')" >Number of copies should be greater than zero</p>
+
+         <br/>
+         <input type="number" id="ISBN" placeholder="ISBN*" formControlName="ISBN" name="ISBN"/><br/>
+        
+         <p class="error-control" *ngIf="validations('ISBN')" >this is not a correcr ISBN</p>
+
+         <br/>
+        <input type="text" placeholder="Title*" id="title" formControlName="title" name="title"/><br/>
+        <p *ngIf="validations('title')">
+            this is not a correcr title
+         </p>
+        <br/>
+        <input type="text" placeholder="Author*" id="author" formControlName="author" name="author"/><br/>
+        <p *ngIf="validations('author')">This is incorrect author</p>
+        <br/>
+        <input type="text" placeholder="Publisher*" id="publisher" formControlName="publisher"/><br/>
+        <p *ngIf="validations('publisher')">The publisher is not valid</p>
+        <ng-multiselect-dropdown
+        [placeholder]="'Select Options'"
+        [data]="dropdownList"
+        [settings]="dropdownSettings"
+        [(ngModel)]="selectedItems"
+        formControlName="dropdownField"        
+        ></ng-multiselect-dropdown>
+        <div id="condition">
+            <mark>({{stringLength()}}/{{summaryLength}})</mark>
+            <textarea formControlName="summary" id="textarea"></textarea>
+            <p *ngIf="validations('summary')">The publisher is not valid</p>
+        </div>
+        <br/>
+        <select (change)="changeMe($event.target.value)" formControlName="category">
+            <option *ngFor="let categoty of categories" [value]="categoty">{{categoty}}</option>
+        </select>
+       
+        <br/>
+        <br/>
+    
+        <input type="submit" value="submit" class="btn btn-success"/>
+    
+    
+    </form>
+</div>

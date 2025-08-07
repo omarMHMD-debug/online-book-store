@@ -1,0 +1,37 @@
+<!-- <div class="container-fluid"> -->
+  <button (click)="addEntity()" class="btn btn-primary">Add {{entity}}</button>
+  <ngx-datatable class="material" [externalPaging]="true" [count]="rows.length" [rows]="displayRows" [columns]="columns"
+    [limit]="page.limit" [offset]="page.offset" (page)="onPage($event)" [headerHeight]="20" [footerHeight]="40"
+    rowHeight="auto" (activate)="onRowActivate($event)">
+  </ngx-datatable>
+
+  <ng-template #imgTpl let-row="row">
+    <img [src]="getSafeUrl(row.imageName)" height="40px" width="40px" />
+  </ng-template>
+  <ng-template #deletee let-row="row">
+    <button class="btn btn-danger" (click)="deleteBook2(row.uuid)">
+      Delete
+    </button>
+  </ng-template>
+
+  <ng-template #update let-row="row">
+    <button class="btn btn-success" (click)="updateBook(row.uuid)">
+      Update
+    </button>
+  </ng-template>
+
+  <ng-template #modalWindow>
+    <div class="modalWindow">
+      <h1>Full Name: {{rowData.fName}} {{rowData.lName}}</h1>
+      <h1>Date of Birth: {{rowData.DOB | date:'yyyy-MM-dd'}}</h1>
+      <h1>Phone Number: {{rowData.mPhone}}</h1>
+      <img [src]="rowData.imageName">
+
+    </div>
+  </ng-template>
+<!-- </div> -->
+
+<!-- [count] it displays the total number down-->
+<!-- [rows] it is the actual rows to be displayed in the list -->
+<!-- limit the number of rows to be displayed  to the user-->
+<!-- [offset] -->

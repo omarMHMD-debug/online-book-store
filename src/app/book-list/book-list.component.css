@@ -1,0 +1,28 @@
+
+/* .book-list{ */
+    /* display: flex;
+}
+.book{
+    display: flex;
+    align-items: flex-start;
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    border: none;
+
+}
+.book img{
+    width: 100px;
+    height: 130px;
+    float: left;
+    flex-shrink: 0;
+    border-radius: 10px;
+}
+
+.book p{
+    line-height: 12px;
+    /* margin-left: 15px; */
+/* }
+.text-container {
+    margin-left: 16px;
+} */ 

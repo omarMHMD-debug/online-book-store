@@ -1,0 +1,30 @@
+p{
+  color: red;
+}
+.container img{
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+#textarea{
+  /* margin-top: 15px; */
+  width: 190px;
+  height: 100px;
+}
+#condition{
+  /* background-color: #ddd; */
+  margin-top: 20px;
+}
+#condition mark{
+  display: block;
+  font-size: 12px;
+  margin-left: 11%;
+  background:none;
+}
+span{
+  font-size: 16px;
+}
+.close-button{
+  border: none;
+  background: none;
+}

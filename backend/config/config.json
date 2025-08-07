@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "omarMHMD",
+    "password": "omarMHMD1989@",
+    "database": "first",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "omarMHMD",
+    "password": "omarMHMD1989@",
+    "database": "first",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "omarMHMD",
+    "password": "omarMHMD1989@",
+    "database": "first",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}

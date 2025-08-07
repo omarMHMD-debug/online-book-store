@@ -1,0 +1,28 @@
+<div class="container">
+    <iframe *ngIf="pdfURL" [src]="pdfURL" width="100%" height="600px"></iframe>
+
+    <img [src]="data.imageName? getSafeUrl(imageData.imageURL+data.imageName):avatarURL" id="imageDetails"/>
+
+    <h3>Number of copies: {{data.numOfCopies}}</h3>
+    <h3>ISBN: {{data.ISBN}}</h3>
+    <h3>Title: {{data.title}}</h3>
+    <h3>Author: {{data.author}}</h3>
+    <h3>Publisher: {{data.publisher}}</h3>
+    <p>Summary: {{data.summary}}</p>
+
+    <button (click)="previewPDF(viewDocumentFrame,data.bookFileName)" class="btn btn-primary"> Preview The Book</button>
+    <button class="btn btn-success" (click)=update(data.uuid)>Update</button>
+    <button class="btn btn-danger" (click)="deleteCurrentBook(data.uuid)">Delete</button>
+
+    <ng-template #viewDocumentFrame>
+<div class="pdfTemplate">
+    <a [href]="pdfURL" download>
+        <button class="btn btn-success button-detail">DOWNLOAD </button>
+
+    </a>
+    <div class="iframe-container" *ngIf="pdfURL">
+        <iframe  [src]="pdfURL" width="100%" height="600px"></iframe>
+    </div>
+</div>        
+    </ng-template>
+</div>

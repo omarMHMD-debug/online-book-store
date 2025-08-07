@@ -1,0 +1,50 @@
+/* You can add global styles to this file, and also import other style files */
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+.toast-bottom-center {
+    bottom: 30px !important;
+    left: 50% !important;
+    transform: translateX(-50%);
+  }
+  .toast-top-center {
+    top:30px !important;
+
+  }
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+.custom-close-icon {
+}
+.ngx-datatable {
+  /* background-color: #ccc; */
+  /* font-size: 46px; */
+  /* overflow-x: visible !important; */
+
+}
+.datatable-header{
+  border-bottom: 1px solid #000;
+}
+.datatable-body{
+  /* background-color: #ddd; */
+}
+
+.container-fluid{
+  /* background-color: red; */
+  width: 70%;
+}
+.ngx-datatable .datatable-footer a
+{
+  color:#000;
+  text-decoration: none;
+  font-size: 15px;
+}
+.ngx-datatable .datatable-footer .page-count
+{
+  font-size: 15px;
+}
+datatable-body-row:hover{
+  background-color: #ddd;
+  cursor: pointer;
+}
+.modalWindow{
+  height: 400px;
+}

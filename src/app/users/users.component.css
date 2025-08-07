@@ -1,0 +1,16 @@
+.modalWindow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 20px;
+}
+h1 {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+}
+.modalWindow img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+}

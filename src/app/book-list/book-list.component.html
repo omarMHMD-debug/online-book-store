@@ -1,0 +1,25 @@
+
+<div class="container">
+    <div class="row">
+      <ng-template appAdminUser="user">
+        <h1 >Welcome to your dashboard admin</h1>
+      </ng-template>
+
+      <ng-template appAdminUser="user">
+        <h1 >Welcome to your dashboard user</h1>
+      </ng-template>
+      
+
+      <div class="book col-sm-3" *ngFor="let oneBook of books; let i=index">
+        <img [src]="oneBook.bookImageName? getSafeUrl(data.imageURL+oneBook.bookImageName):avatarURL"  alt="Book Image" />
+        <div class="text-container">
+          <p>book name: {{ oneBook.title }}</p>
+          <p>Author: {{ oneBook.author }}</p>
+          <p>ISBN: {{ oneBook.ISBN }}</p>
+          <p>Available? Yes</p>
+          <button class="btn btn-success" (click)="open(oneBook)">Details</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  

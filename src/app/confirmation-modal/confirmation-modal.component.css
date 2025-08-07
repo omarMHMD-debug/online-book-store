@@ -1,0 +1,15 @@
+.componentBody {
+    background-color: #ddd;
+    width: 350px;
+    height: 150px;
+    padding-left: 70px;
+  }
+  
+  .yes {
+    margin-right: 30px;
+    margin-top: 50px;
+  }
+  .no {
+    margin-top: 50px;
+  }
+  

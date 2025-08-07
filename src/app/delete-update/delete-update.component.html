@@ -1,0 +1,41 @@
+<div class="container">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>index</th>
+          <th>image</th>
+          <th>Book Name</th>
+          <th>Author Name</th>
+          <th>ISBN</th>
+          <!-- <td>Number of copies</td> -->
+          <th>Delete</th>
+          <th>Update</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let oneBook of mydata; let i = index"  style="background-color: #000;">
+          <td>{{ oneBook.uuid }}</td>
+          <td><img [src]=" oneBook.bookImageName? getSafeUrl(data.imageURL+oneBook.bookImageName): avatarURL" alt="Book Image" /></td>
+          <td>{{ oneBook.title }}</td>
+          <td>{{ oneBook.author }}</td>
+          <td>{{ oneBook.ISBN }}</td>
+          <!-- <td>{{oneBook.}}</td> -->
+          <td>
+            <button class="btn btn-danger" (click)="deleteBook(oneBook.uuid)">
+              Delete
+            </button>
+          </td>
+          <td>
+            <button class="btn btn-success" (click)="updateBook(oneBook.uuid)">
+              Update
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <!-- <ng-template [ngIf]="update">
+      <app-add-book/>
+  
+  </ng-template> -->
+  

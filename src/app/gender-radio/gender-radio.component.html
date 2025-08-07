@@ -1,0 +1,11 @@
+<!-- <label>{{ to.label }}</label> -->
+<div *ngFor="let option of to.options">
+  <input 
+    type="radio" 
+    [value]="option.value" 
+    [formControl]="formControl" 
+    [formlyAttributes]="field"
+  />
+  {{ option.label }}
+  <!-- <h2>i am here</h2> -->
+</div>

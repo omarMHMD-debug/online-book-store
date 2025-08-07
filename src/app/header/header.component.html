@@ -1,0 +1,21 @@
+<header>
+    <div class="container">
+        <div class="my-logo"><a href=""><img src="../../assets/logo.png"></a></div>
+    </div>
+    <div class="menu">
+        <ul>
+            <li> <a routerLink=""><mat-icon>home</mat-icon>Home</a> </li>
+            <li><a routerLink="/delete-update">Delete\Update</a> </li>
+            <li><a routerLink="/add-book"> Add Book</a> </li>
+            <li> <a routerLink="/users-list"> <mat-icon>person</mat-icon> Users</a></li>
+            <select (change)="onChange($event.target.value)">
+                <option value="seeYou" >See you</option>
+                <option value="goTo" >Go To</option>
+                <option value="logout" >Logout</option>
+              
+              
+            </select>
+        </ul>
+      
+    </div>
+</header>

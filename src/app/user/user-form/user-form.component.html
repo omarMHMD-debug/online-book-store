@@ -1,0 +1,13 @@
+<div class="container">
+    <div class="row">
+        <img [src]="this.previewURL?this.previewURL: user?.imageName? sanitizeUrl(user.imageName): data.userAvatar" />
+
+        <form [formGroup]="form" (ngSubmit)="onSubmit()">
+            <formly-form [model]="model" [fields]="fields" [form]="form"></formly-form>
+
+            <input type="file" name="userImage" id="userImage" (change)="onFileUpload($event)" required/><br/><br/>
+
+            <button type="submit" class="btn btn-success" [disabled]="form.invalid">Submit</button>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,14 @@
+.container{
+    margin: 0 auto;
+    width: 60%;
+    background-color: #ccc;
+}
+img{
+    width: 1204px;
+    height: 1420px;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+h1{
+    font-size: 1000px;
+}

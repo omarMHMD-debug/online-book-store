@@ -1,0 +1,74 @@
+[
+  {
+    "title": "updated",
+    "ISBN": "434343",
+    "author": "updated",
+    "publisher": "updated",
+    "summary": "rewerereupdated",
+    "numOfCopies": "3",
+    "category": "second",
+    "bookName": "bookName-1725152200408.pdf",
+    "uuid": "4aee5ad9-28c3-4791-a55f-088c0516c3a7",
+    "fileName": "fileName-1725152589812.jpg"
+  },
+  {
+    "title": "trrtrr",
+    "ISBN": "545454",
+    "author": "gfgfgf",
+    "publisher": "dfdfdf",
+    "summary": "dsdsdswewww",
+    "numOfCopies": "4",
+    "category": "third",
+    "bookName": "bookName-1725152456830.pdf",
+    "uuid": "62572066-f4fc-4ec7-a278-36fcf6bb17fc",
+    "fileName": "fileName-1725152724924.jpg"
+  },
+  {
+    "title": "trtrtr",
+    "ISBN": "544545",
+    "author": "gffgf",
+    "publisher": "hghghg",
+    "summary": "ereetrtrtr",
+    "numOfCopies": "4",
+    "category": "third",
+    "fileName": "",
+    "bookName": "bookName-1725159298342.pdf",
+    "uuid": "3614743e-78d2-4952-9184-4bcbdc1ca158"
+  },
+  {
+    "title": "rerere",
+    "ISBN": "434342",
+    "author": "rferedf",
+    "publisher": "fdfddf",
+    "summary": "wewewewewwe",
+    "numOfCopies": "43",
+    "category": "third",
+    "uuid": "a5a53a18-88d3-4209-803d-3d043b774cb6",
+    "bookName": "bookName-1725224771486.pdf",
+    "fileName": "fileName-1725224771479.jpg"
+  },
+  {
+    "title": "rererer",
+    "ISBN": "434343",
+    "author": "rerdfdf",
+    "publisher": "rerdfdf",
+    "summary": "reretrtrwe",
+    "numOfCopies": "4",
+    "category": "third",
+    "uuid": "d776eb08-f9fd-4ef9-80d3-d7c100d470ff",
+    "bookName": "bookName-1725225251201.pdf",
+    "fileName": "fileName-1725225251195.jpg"
+  },
+  {
+    "title": "ererff",
+    "ISBN": "4344343",
+    "author": "fdfdfgfg",
+    "publisher": "sdsdsdds",
+    "summary": "fdfdfgfgfgf",
+    "numOfCopies": "4",
+    "category": "second",
+    "uuid": "0fe21c88-9684-4921-b528-52d1d2517764",
+    "bookName": "bookName-1725249084754.pdf",
+    "fileName": "fileName-1725249084749.jpg"
+  }
+]
